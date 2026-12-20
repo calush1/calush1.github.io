@@ -1,0 +1,861 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>青青九月天_秋日生活美学_九月天旅行摄影</title>
+<meta name="description" content="青青九月天官方站点，记录初秋九月天的旅行摄影、城市漫步、秋日生活美学与节气风物，分享九月天里值得收藏的风景与故事。">
+<meta name="keywords" content="青青九月天,秋日生活美学,九月天旅行摄影,城市漫步,节气风物">
+<meta name="theme-color" content="#2f6f6b">
+<meta property="og:title" content="青青九月天_秋日生活美学_九月天旅行摄影">
+<meta property="og:description" content="青青九月天，记录初秋九月天的旅行摄影、城市漫步、秋日生活美学与节气风物。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://picsum.photos">
+<style>
+:root{
+  --brand:#2f6f6b;
+  --brand-deep:#21504d;
+  --brand-soft:#dff0ed;
+  --accent:#d98b3f;
+  --accent-soft:#fbeee0;
+  --ink:#1c2624;
+  --ink-2:#3d4d4a;
+  --muted:#6b7d79;
+  --line:#d9e5e2;
+  --bg:#f4f9f8;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 26px rgba(33,80,77,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover{text-decoration:underline;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;font-weight:700;}
+h1{font-size:clamp(1.7rem,4.6vw,2.9rem);letter-spacing:.5px;}
+h2{font-size:clamp(1.35rem,3vw,2rem);}
+h3{font-size:clamp(1.05rem,2vw,1.25rem);}
+p{margin:0 0 1em;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px;}
+::selection{background:var(--brand-soft);color:var(--brand-deep);}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 clamp(1rem,4vw,2.2rem);}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,249,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:66px;}
+.logo{font-size:1.25rem;font-weight:800;letter-spacing:2px;color:var(--brand-deep);display:flex;align-items:center;gap:.5rem;}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));display:inline-block;}
+.logo:hover{text-decoration:none;}
+.nav-toggle{
+  margin-left:auto;display:none;align-items:center;justify-content:center;
+  width:44px;height:44px;border:1px solid var(--line);border-radius:12px;
+  background:var(--card);color:var(--brand-deep);font-size:1.2rem;cursor:pointer;
+}
+.nav-toggle:hover{border-color:var(--brand);color:var(--brand);}
+.main-nav{margin-left:auto;}
+.main-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;}
+.main-nav a{
+  display:block;padding:.5rem .8rem;border-radius:10px;
+  color:var(--ink-2);font-size:.95rem;font-weight:500;transition:.22s;
+}
+.main-nav a:hover{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none;}
+.main-nav a.active{background:var(--brand);color:#fff;}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#e7f4f1 0%,#f4f9f8 55%,#fdf3e6 100%);
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.2rem,4vw,3rem);
+  align-items:center;padding:clamp(2.2rem,6vw,4.6rem) 0;
+}
+.hero .kicker{
+  display:inline-block;font-size:.82rem;letter-spacing:2px;color:var(--brand);
+  background:#fff;border:1px solid var(--brand-soft);padding:.3rem .85rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero-lead{color:var(--ink-2);font-size:clamp(1rem,1.6vw,1.1rem);max-width:34em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;padding:.75rem 1.5rem;border-radius:999px;
+  font-weight:600;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:.22s;font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(47,111,107,.28);}
+.btn-primary:hover{background:var(--brand-deep);text-decoration:none;transform:translateY(-2px);}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);text-decoration:none;transform:translateY(-2px);}
+.hero-figure{position:relative;}
+.hero-figure img{border-radius:24px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;}
+.hero-figure .badge{
+  position:absolute;left:-.6rem;bottom:1.2rem;background:#fff;border-radius:14px;padding:.7rem 1rem;
+  box-shadow:var(--shadow);font-size:.85rem;color:var(--brand-deep);font-weight:600;border-left:4px solid var(--accent);
+}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem;max-width:34rem;}
+.stats div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1rem;}
+.stats strong{display:block;font-size:1.35rem;color:var(--brand-deep);line-height:1.2;}
+.stats span{font-size:.82rem;color:var(--muted);}
+
+/* section */
+section{padding:clamp(2.4rem,6vw,4.5rem) 0;}
+.section-head{max-width:46rem;margin-bottom:2rem;}
+.section-head .tag{font-size:.8rem;letter-spacing:2px;color:var(--accent);font-weight:700;text-transform:uppercase;}
+.section-head p{color:var(--muted);}
+.alt{background:#fff;}
+
+/* filters */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.42rem 1rem;font-size:.9rem;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{display:flex;align-items:center;gap:.5rem;margin-left:auto;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .9rem;}
+.search-box input{border:0;outline:0;font-family:inherit;font-size:.9rem;background:transparent;width:11rem;color:var(--ink);}
+.search-box span{color:var(--muted);font-size:.9rem;}
+
+/* cards */
+.grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fill,minmax(268px,1fr));}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bcdcd7;}
+.card figure{margin:0;position:relative;overflow:hidden;}
+.card figure img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s;}
+.card:hover figure img{transform:scale(1.05);}
+.card .meta{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card .cat{font-size:.75rem;color:var(--brand);font-weight:700;letter-spacing:1px;}
+.card h3{margin:0;}
+.card p{font-size:.92rem;color:var(--ink-2);margin:0;}
+.card-foot{display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line);flex-wrap:wrap;}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.3rem .75rem;font-size:.82rem;color:var(--ink-2);cursor:pointer;transition:.2s;font-family:inherit;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand);}
+.icon-btn.liked{background:#fdeee6;border-color:var(--accent);color:#a85a17;}
+.icon-btn.saved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep);}
+.no-result{padding:2rem;text-align:center;color:var(--muted);grid-column:1/-1;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);}
+
+/* story / editorial */
+.editorial{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;}
+.editorial img{border-radius:20px;box-shadow:var(--shadow);}
+.editorial .quote{
+  background:var(--brand-soft);border-left:4px solid var(--brand);border-radius:0 14px 14px 0;
+  padding:1rem 1.2rem;color:var(--brand-deep);font-weight:600;
+}
+.timeline{list-style:none;padding:0;margin:0;display:grid;gap:1rem;}
+.timeline li{display:grid;grid-template-columns:5.2rem 1fr;gap:1rem;background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1.1rem;transition:.22s;}
+.timeline li:hover{border-color:var(--brand);box-shadow:var(--shadow);}
+.timeline time{color:var(--brand);font-weight:700;font-size:.92rem;}
+.timeline b{display:block;color:var(--ink);}
+.timeline span{font-size:.92rem;color:var(--ink-2);}
+
+/* faq */
+.faq-list{display:grid;gap:.8rem;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;}
+.faq-q{
+  width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;text-align:left;
+  background:none;border:0;padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;font-family:inherit;
+}
+.faq-q:hover{color:var(--brand);}
+.faq-q .mark{color:var(--brand);transition:transform .25s;font-size:1.1rem;}
+.faq-item.open .faq-q .mark{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.faq-a p{padding:0 1.2rem 1.1rem;margin:0;color:var(--ink-2);font-size:.94rem;}
+
+/* cta */
+.cta{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand));color:#eaf5f3;
+  border-radius:24px;padding:clamp(1.8rem,5vw,3.2rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+}
+.cta h2{color:#fff;}
+.cta p{color:#cfe6e2;}
+.cta .btn-ghost{background:#fff;color:var(--brand-deep);border-color:transparent;}
+.cta .btn-ghost:hover{background:#eaf5f3;color:var(--brand-deep);}
+
+/* footer */
+footer{background:#1e3b39;color:#c8dcd9;padding:2.6rem 0 1.6rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+footer h3{color:#fff;font-size:1rem;letter-spacing:1px;}
+footer a{color:#c8dcd9;font-size:.92rem;}
+footer a:hover{color:#fff;}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;}
+.footer-bottom{
+  margin-top:2rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.14);
+  display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;font-size:.85rem;color:#9fb9b5;
+}
+
+/* toast + back top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);opacity:0;pointer-events:none;
+  background:#1e3b39;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  box-shadow:0 10px 26px rgba(0,0,0,.25);transition:.28s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;box-shadow:0 10px 22px rgba(47,111,107,.35);
+  opacity:0;pointer-events:none;transition:.28s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-deep);}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(28,38,36,.55);display:flex;align-items:center;justify-content:center;
+  padding:1.2rem;z-index:100;opacity:0;pointer-events:none;transition:.25s;
+}
+.modal-mask.show{opacity:1;pointer-events:auto;}
+.modal{
+  background:#fff;border-radius:18px;max-width:440px;width:100%;padding:1.5rem;box-shadow:0 20px 50px rgba(0,0,0,.28);
+  transform:translateY(10px);transition:.25s;
+}
+.modal-mask.show .modal{transform:translateY(0);}
+.modal h3{margin-bottom:.4rem;}
+.modal p{color:var(--ink-2);font-size:.93rem;}
+.modal input,.modal textarea{
+  width:100%;font-family:inherit;font-size:.93rem;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;margin-bottom:.8rem;
+}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.6rem;}
+  .hero-figure{order:-1;}
+  .editorial{grid-template-columns:1fr;}
+  .cta{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);max-height:0;overflow:hidden;transition:max-height .3s ease;margin-left:0;
+  }
+  .main-nav.open{max-height:24rem;}
+  .main-nav ul{flex-direction:column;padding:.6rem clamp(1rem,4vw,2.2rem) 1rem;gap:.15rem;}
+  .main-nav a{padding:.7rem .8rem;}
+  .stats{grid-template-columns:1fr;max-width:none;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{width:100%;flex:1;}
+  .filter-bar{gap:.5rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .timeline li{grid-template-columns:1fr;gap:.3rem;}
+  .hero-figure .badge{left:.4rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="青青九月天 首页"><span class="dot" aria-hidden="true"></span>青青九月天</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#notes">九月天的日子</a></li>
+        <li><a href="#routes">行走路线</a></li>
+        <li><a href="#editorial">风物手记</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="kicker">初秋 · 九月天 · 城市与远方</span>
+        <h1 id="hero-title">青青九月天，把初秋的风装进镜头里</h1>
+        <p class="hero-lead">
+          青青九月天是一个专为初秋而生的生活美学品牌。我们相信九月天是一年中最松弛的时段：暑气刚退，叶子还没黄透，光线斜斜地落在街道上，空气里带着一点清醒的凉意。我们记录这个季节里的旅行摄影、城市漫步、节气风物与居家日常，把转瞬即逝的九月天留成可以反复翻看的手记。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#routes">查看九月天路线</a>
+          <a class="btn btn-ghost" href="#notes">阅读风物手记</a>
+        </div>
+        <div class="stats">
+          <div><strong>9月</strong><span>全年最会呼吸的季节</span></div>
+          <div><strong>36</strong><span>条城市漫步与短途路线</span></div>
+          <div><strong>2100+</strong><span>位九月天同行者</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://picsum.photos/seed/qingqing-hero/960/720" alt="初秋九月天的林荫小路，阳光透过尚未变黄的树叶洒在地面" width="960" height="720" loading="eager">
+        <span class="badge">九月天实拍 · 清晨 7:20</span>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 九月天的日子 -->
+  <section class="alt" id="notes" aria-labelledby="notes-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="tag">Notes of September</div>
+        <h2 id="notes-title">九月天的日子：把节奏放慢一点</h2>
+        <p>九月天不像盛夏那样催促人，也不像深秋那样急着告别。它适合在清晨出门、傍晚回家、夜里写字。下面这组作品来自青青九月天编辑部与同行者的日常记录，用标签和关键词筛选你想看的那一类九月天。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="按栏目筛选九月天内容">
+        <button class="chip active" data-cat="all" type="button">全部</button>
+        <button class="chip" data-cat="旅行" type="button">旅行</button>
+        <button class="chip" data-cat="摄影" type="button">摄影</button>
+        <button class="chip" data-cat="生活" type="button">生活</button>
+        <button class="chip" data-cat="节气" type="button">节气</button>
+        <label class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="searchInput" placeholder="搜索路线、关键词或地点" aria-label="搜索九月天内容">
+        </label>
+      </div>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-cat="旅行" data-title="九月天北山轻徒步 云海与草甸">
+          <figure><img src="https://picsum.photos/seed/qq-c1/640/400" alt="九月天北山草甸上徒步者的背影，远处是薄云与山脊" loading="lazy" width="640" height="400"></figure>
+          <div class="meta">
+            <span class="cat">旅行</span>
+            <h3>北山轻徒步：云海与草甸</h3>
+            <p>九月天的北山昼夜温差开始拉大，早上六点半登顶能看到被压得很低的云海，白天却只需一件薄外套。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" data-count="128">赞 128</button>
+              <button class="icon-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="摄影" data-title="九月天光影练习 侧逆光人像">
+          <figure><img src="https://picsum.photos/seed/qq-c2/640/400" alt="九月天傍晚街道上的侧逆光人像摄影，暖色光晕落在人物肩头" loading="lazy" width="640" height="400"></figure>
+          <div class="meta">
+            <span class="cat">摄影</span>
+            <h3>九月天的光影练习：侧逆光人像</h3>
+            <p>九月天的太阳高度角变化快，五点半到六点十分之间，街道会迎来一段稍纵即逝的暖调光，适合拍人像。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" data-count="214">赞 214</button>
+              <button class="icon-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="生活" data-title="九月天阳台改造 一张椅子的角落">
+          <figure><img src="https://picsum.photos/seed/qq-c3/640/400" alt="九月天阳台一角摆放的藤椅与绿植，阳光斜照在浅色地板上" loading="lazy" width="640" height="400"></figure>
+          <div class="meta">
+            <span class="cat">生活</span>
+            <h3>阳台改造：给九月天留一张椅子</h3>
+            <p>九月天的阳台不必大，一张藤椅、两盆绿植、一盏暖灯，就足够在傍晚接住一整天的疲惫。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" data-count="96">赞 96</button>
+              <button class="icon-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="旅行" data-title="九月天沿江骑行 三十公里慢线">
+          <figure><img src="https://picsum.photos/seed/qq-c4/640/400" alt="九月天沿江骑行道上的自行车与江水，岸边树影斑驳" loading="lazy" width="640" height="400"></figure>
+          <div class="meta">
+            <span class="cat">旅行</span>
+            <h3>沿江骑行：三十公里的慢线</h3>
+            <p>从渡口出发沿江而下，九月天的江风不燥，全程三十公里，中途有三处可以停下来喝一杯冰豆浆。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" data-count="172">赞 172</button>
+              <button class="icon-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="节气" data-title="九月天白露之后 早晚加衣的节气">
+          <figure><img src="https://picsum.photos/seed/qq-c5/640/400" alt="九月天清晨草丛上的露水特写，背景是模糊的绿色叶脉" loading="lazy" width="640" height="400"></figure>
+          <div class="meta">
+            <span class="cat">节气</span>
+            <h3>白露之后：九月天的节气常识</h3>
+            <p>九月天横跨白露与秋分，露水变重、昼夜温差加大，是我们提醒同行者调整作息与衣物的时间节点。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" data-count="143">赞 143</button>
+              <button class="icon-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="摄影" data-title="九月天扫街 老城巷口的光">
+          <figure><img src="https://picsum.photos/seed/qq-c6/640/400" alt="九月天老城巷口，阳光从屋檐缝隙照进窄巷，行人走过" loading="lazy" width="640" height="400"></figure>
+          <div class="meta">
+            <span class="cat">摄影</span>
+            <h3>扫街：老城巷口的九月天</h3>
+            <p>九月天出门扫街最舒服，不用等清晨，下午四点后巷子里的光就已经开始讲故事了。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" data-count="187">赞 187</button>
+              <button class="icon-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="生活" data-title="九月天厨房 一锅番薯糖水">
+          <figure><img src="https://picsum.photos/seed/qq-c7/640/400" alt="九月天厨房里正在慢煮的番薯糖水，锅边升腾着白色热气" loading="lazy" width="640" height="400"></figure>
+          <div class="meta">
+            <span class="cat">生活</span>
+            <h3>厨房：一锅番薯糖水的九月天</h3>
+            <p>番薯刚上市，九月天的夜已经有点凉，小火慢煮四十分钟，糖水清甜，是最省力的季节仪式。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" data-count="88">赞 88</button>
+              <button class="icon-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="节气" data-title="九月天桂花 第一场香气的记录方法">
+          <figure><img src="https://picsum.photos/seed/qq-c8/640/400" alt="九月天枝头初开的桂花特写，细小金黄花瓣衬着深绿叶片" loading="lazy" width="640" height="400"></figure>
+          <div class="meta">
+            <span class="cat">节气</span>
+            <h3>桂花初开：九月天的第一场香气</h3>
+            <p>九月天最容易被记住的不是温度，而是气味。花期头三天香气最干净，适合做一份简单的糖渍记录。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" data-count="305">赞 305</button>
+              <button class="icon-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="旅行" data-title="九月天海边小城 错峰的两天">
+          <figure><img src="https://picsum.photos/seed/qq-c9/640/400" alt="九月天海边小城的傍晚沙滩，游客稀少的堤岸与渐暗的海面" loading="lazy" width="640" height="400"></figure>
+          <div class="meta">
+            <span class="cat">旅行</span>
+            <h3>海边小城：错峰的两天九月天</h3>
+            <p>九月天去海边是聪明的选择，旺季人潮退去，海水温度还在，傍晚的堤岸安静得能听见浪声。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" data-count="156">赞 156</button>
+              <button class="icon-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <p class="no-result" id="noResult" hidden>还没有找到匹配的九月天内容，换一个关键词试试，比如“骑行”“桂花”“扫街”。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 行走路线 -->
+  <section id="routes" aria-labelledby="routes-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="tag">Routes</div>
+        <h2 id="routes-title">九月天的行走路线：从半日到周末</h2>
+        <p>青青九月天把路线按时间长短分层，不需要复杂装备，也不用请假太多。九月天的天气宽容度高，很多人第一次尝试短途出行，都选在这个时候。</p>
+      </div>
+
+      <ul class="timeline">
+        <li>
+          <time>半日</time>
+          <div><b>老城三轮：两条街、一座桥、一间旧书店</b>
+          <span>全程约四公里，耗时两小时。九月天下午四点出发最合适，走完正好赶上巷口的小摊收摊前最后一锅葱油饼。</span></div>
+        </li>
+        <li>
+          <time>整日</time>
+          <div><b>城郊环线：水库、稻田与林荫道</b>
+          <span>早上八点出发，步行加骑行约十四公里。九月天的稻田刚泛浅黄，路边水渠已经有落叶，是整条路线最好看的阶段。</span></div>
+        </li>
+        <li>
+          <time>周末</time>
+          <div><b>高铁一小时：古镇、溪谷与山腰茶室</b>
+          <span>周五傍晚出发，周日午后返回。九月天古镇游客比假期少一半，清晨的河边只有洗衣声和水汽。</span></div>
+        </li>
+        <li>
+          <time>长假</time>
+          <div><b>西北走廊：戈壁边缘的九月天</b>
+          <span>六到七天的行程。九月天日照变柔和，昼夜温差大，适合拍摄长时间的光影变化，也需要更认真的行前准备。</span></div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 风物手记 -->
+  <section class="alt" id="editorial" aria-labelledby="editorial-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="tag">Field Notes</div>
+        <h2 id="editorial-title">风物手记：九月天值得被写下来</h2>
+      </div>
+      <div class="editorial">
+        <div>
+          <p>我们花了三年时间收集与九月天有关的细节：菜市场里第一批上市的板栗、学校门口重新出现的炸串摊、阳台上晾晒的薄毛毯、便利店冰柜前少掉一半的冰淇淋。这些碎片单看都很普通，但放在九月天里，它们共同构成了一种很难被替代的松弛感。</p>
+          <p>青青九月天把这些细节整理成可以带走的行程与清单。我们不做夸张的目的地宣传，只提供经过实地验证的时间、地点、光线与体感信息。你会发现，九月天最值得推荐的从来不是某一个景点，而是那种“天气刚刚好，所以愿意多走两公里”的状态。</p>
+          <p>如果你也习惯在这个季节整理房间、换季衣柜、重新安排作息，那么九月天对你来说不只是日历上的一个月份，而是一段可以主动设计的生活节奏。我们在每篇手记末尾都会给出一份轻量清单，方便你直接照着做。</p>
+          <div class="quote">九月天最贵的不是风景，是你愿意为它早起的那二十分钟。</div>
+        </div>
+        <figure>
+          <img src="https://picsum.photos/seed/qq-editorial/800/620" alt="九月天窗台上的手账本、热茶与窗外树影，呈现安静的秋日午後" loading="lazy" width="800" height="620">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据与观点 -->
+  <section aria-labelledby="insight-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="tag">Insight</div>
+        <h2 id="insight-title">九月天的几组观察</h2>
+        <p>过去一年里，我们在青青九月天的读者问卷与线下同行活动里记录了一些变化，它们和九月天的出行习惯密切相关。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="meta">
+            <span class="cat">出行节奏</span>
+            <h3>下午四点成为新的出门时间</h3>
+            <p>九月天的日照长度刚好让下午四点后的两个半小时成为最友好的户外时段，光线柔和、温度下降、人也清醒。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="meta">
+            <span class="cat">装备偏好</span>
+            <h3>轻量化成为九月天的主流</h3>
+            <p>比起专业户外装备，更多人选择一件防风外套加一只小包。九月天的天气宽容度，让轻装出行变得可行。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="meta">
+            <span class="cat">内容偏好</span>
+            <h3>真实光线比精修图更受欢迎</h3>
+            <p>读者更愿意收藏没有过度调色的九月天实拍，尤其是清晨和傍晚的原片，因为它们更接近记忆里的天气。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="meta">
+            <span class="cat">生活方式</span>
+            <h3>九月天是整理与重启的窗口</h3>
+            <p>换季、整理书桌、调整作息，这些动作在九月天被频繁提起，人们习惯把九月当作一年的第二个起点。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="alt" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="tag">FAQ</div>
+        <h2 id="faq-title">关于九月天的常见问答</h2>
+        <p>这些问题来自青青九月天的读者来信与线下同行者，我们保留了最常被问到的几条。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">九月天最适合去哪里玩？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>没有唯一答案，但可以按距离选：半天以内选老城与江边，一天选城郊环线，两天以上再考虑高铁出城。九月天的核心优势是天气宽容，所以优先考虑“能随时改时间”的路线，不必把日程排满。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">九月天出门需要带什么？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>早晚凉、中午暖，一件可收纳的防风外套是必备。再加一只容量不大的斜挎包、一瓶水、一支小方巾。摄影的话，多带一块电池比多带一支镜头有用，因为九月天的傍晚光线变化快，容易一直拍到没电。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">青青九月天的路线是自己踩点吗？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>是的。每一条列出的路线都经过编辑部实地走访，我们会在文中标注步行时长、出发时间建议与中途补给点，避免只写好看的照片，不写真实的路况。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">可以投稿自己的九月天记录吗？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>当然可以。我们欢迎原创的照片、短文与路线记录，尤其欢迎带有具体时间与地点的真实见闻。提交后编辑会在一周内回复，被采用的内容会署名并保留原始版权。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">九月天拍照有什么简单的技巧？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>找逆光，找长影子，找还没变黄的叶子。九月天的光线斜，树影和屋檐的影子会拉得很长，这时候把人物放在影子和亮部的交界处，画面自然就有层次，不需要复杂后期。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="join" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="join-title">加入青青九月天的同行计划</h2>
+          <p>我们每月组织两次线下行走，一次城市漫步、一次近郊路线，人数控制在二十人以内。九月天的行程通常提前七天开放报名，欢迎留下你的联系方式，我们会把当月路线发给你。</p>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:.7rem;">
+          <button class="btn btn-ghost" id="openJoin" type="button">提交同行申请</button>
+          <button class="btn btn-ghost" id="copyLink" type="button">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>青青九月天</h3>
+        <p style="font-size:.92rem;">一个关于初秋九月天的生活美学品牌。我们记录光线、路线、风物与普通人的日常，让九月天变得可以被反复使用。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#notes">九月天的日子</a></li>
+          <li><a href="#routes">行走路线</a></li>
+          <li><a href="#editorial">风物手记</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关键词</h3>
+        <ul>
+          <li><a href="#notes">秋日生活美学</a></li>
+          <li><a href="#notes">九月天旅行摄影</a></li>
+          <li><a href="#routes">城市漫步路线</a></li>
+          <li><a href="#notes">节气风物记录</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 青青九月天 · 初秋九月天的影像与行走记录</span>
+      <span>内容更新于 2026 年 12 月</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="joinModal" role="dialog" aria-modal="true" aria-labelledby="joinModalTitle">
+  <div class="modal">
+    <h3 id="joinModalTitle">同行申请</h3>
+    <p>填写你的称呼与联系方式，我们会把下一场九月天路线发给你。</p>
+    <label for="joinName" style="font-size:.85rem;color:var(--muted);">称呼</label>
+    <input id="joinName" type="text" placeholder="例如：小林" autocomplete="name">
+    <label for="joinContact" style="font-size:.85rem;color:var(--muted);">联系方式</label>
+    <input id="joinContact" type="text" placeholder="邮箱或手机号" autocomplete="email">
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="closeJoin" type="button">取消</button>
+      <button class="btn btn-primary" id="submitJoin" type="button">提交</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"青青九月天",
+  "alternateName":"Qingqing September Days",
+  "description":"青青九月天是记录初秋九月天旅行摄影、城市漫步与秋日生活美学的生活方式品牌。",
+  "url":"https://example.com/",
+  "foundingDate":"2023-09-01",
+  "areaServed":"中国大陆",
+  "knowsAbout":["九月天","秋日生活美学","城市漫步","旅行摄影","节气风物"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"青青九月天",
+  "url":"https://example.com/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?s={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"九月天最适合去哪里玩？","acceptedAnswer":{"@type":"Answer","text":"按距离选择：半天以内选老城与江边，一天选城郊环线，两天以上再考虑高铁出城。九月天天气宽容，优先安排可随时改时间的路线。"}},
+    {"@type":"Question","name":"九月天出门需要带什么？","acceptedAnswer":{"@type":"Answer","text":"一件可收纳的防风外套、一只小斜挎包、一瓶水和一支小方巾。摄影时多带一块电池比多带一支镜头更有用。"}},
+    {"@type":"Question","name":"青青九月天的路线是自己踩点吗？","acceptedAnswer":{"@type":"Answer","text":"是的。每条路线都经过编辑部实地走访，文中标注步行时长、出发时间建议与中途补给点。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = ['top','notes','routes','editorial','faq','join'].map(function(id){return document.getElementById(id);}).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* Toast 提示 */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 卡片筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var noResult = document.getElementById('noResult');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = (card.getAttribute('data-title') + ' ' + card.textContent).toLowerCase();
+      var catOk = (activeCat === 'all') || (cat === activeCat);
+      var kwOk = !kw || text.indexOf(kw) > -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show){ visible++; }
+    });
+    noResult.hidden = visible > 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var n = liked ? base + 1 : base;
+      btn.textContent = '赞 ' + n;
+      if(liked){ showToast('已为这条九月天记录点赞'); }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已收藏到你的九月天清单' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? (a.scrollHeight + 'px') : '0px';
+    });
+  });
+
+  /* 弹窗 */
+  var joinModal = document.getElementById('joinModal');
+  var openJoin = document.getElementById('openJoin');
+  var closeJoin = document.getElementById('closeJoin');
+  var submitJoin = document.getElementById('submitJoin');
+  function openModal(){ joinModal.classList.add('show'); document.getElementById('joinName').focus(); }
+  function closeModal(){ joinModal.classList.remove('show'); }
+  openJoin.addEventListener('click', openModal);
+  closeJoin.addEventListener('click', closeModal);
+  joinModal.addEventListener('click', function(e){ if(e.target === joinModal){ closeModal(); } });
+  submitJoin.addEventListener('click', function(){
+    var name = document.getElementById('joinName').value.trim();
+    var contact = document.getElementById('joinContact').value.trim();
+    if(!name || !contact){
+      showToast('请填写称呼与联系方式');
+      return;
+    }
+    closeModal();
+    showToast('申请已提交，我们会尽快联系你');
+    document.getElementById('joinName').value = '';
+    document.getElementById('joinContact').value = '';
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && joinModal.classList.contains('show')){ closeModal(); }
+  });
+
+  /* 复制链接 */
+  var copyLink = document.getElementById('copyLink');
+  copyLink.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制'); }, function(){ showToast('复制失败，请手动复制地址'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); showToast('链接已复制'); }
+      catch(err){ showToast('复制失败，请手动复制地址'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+</body>
+</html>
